@@ -5,7 +5,7 @@ go 1.25.0
 require (
 	github.com/makiuchi-d/gozxing v0.1.1
 	github.com/pdfcpu/pdfcpu v0.11.1
-	golang.org/x/text v0.35.0
+	golang.org/x/text v0.39.0
 )
 
 require (
